@@ -1,0 +1,35 @@
+# Canonical item bank for atom 4.1.b (single source of truth).
+# Consumed by: local self-check (portal) AND gen/export.py -> Google Forms.
+atom: "4.1.b"
+title: "Device tampering and physical compromise"
+lo: ["4.1.B"]
+items:
+  - id: q1
+    type: mcq
+    prompt: "A security analyst discovers a small adapter connected between a desktop computer's USB port and the keyboard cable. No software alerts have been triggered. What type of physical attack is this?"
+    options: ["USB Rubber Ducky", "Hardware keylogger", "Cold boot attack", "BIOS malware"]
+    answer: 1
+    points: 1
+    explain: "A hardware keylogger sits between the keyboard and USB port to log typing physically without software detection."
+  - id: q2
+    type: multi
+    prompt: "Which of the following mitigations specifically address threats arising from physical theft of a laptop hard drive?"
+    options:
+      - "Full Disk Encryption (FDE)"
+      - "Strong operating system logon passwords"
+      - "Trusted Platform Module (TPM) integration"
+      - "Software-based firewalls"
+    answer: [0, 2]
+    points: 2
+    explain: "Full Disk Encryption (FDE) prevents an attacker from reading data off a stolen drive, and TPM checks boot integrity before releasing keys. OS login passwords and local firewalls can be bypassed if the hard drive is physically removed and read on a different system."
+  - id: q3
+    type: short
+    prompt: "Name the keystroke injection tool disguised as a standard USB flash drive that executes pre-programmed commands by mimicking a keyboard."
+    accept: ["usb rubber ducky", "rubber ducky", "keystroke injector", "keystroke injection tool"]
+    points: 1
+    explain: "A USB Rubber Ducky is a classic physical attack tool that mimics a keyboard to run commands at high speed."
+  - id: q4
+    type: code
+    prompt: "Implement the physical audit log parser in problem/ (graded automatically by tests.py)."
+    grader: "problem"
+    points: 3

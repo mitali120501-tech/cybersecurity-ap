@@ -1,0 +1,26 @@
+LO-resource matrix
+
+| AP LO cluster | Deep open resource | Reference source | Specific lab / exercise | GitHub / open repo |
+|---|---|---|---|---|
+| **Unit 1: Adversaries, social engineering, passwords, public Wi‑Fi, AI threats** | **SANS Cyber Aces** for fundamentals and attack concepts  [wicys](https://www.wicys.org/resources/free-online-learning/) | **Wikiversity** security pages for quick concept review  [en.wikiversity](https://en.wikiversity.org/wiki/Internet_Fundamentals/Security) | **Try Cyber micro-challenges** for awareness and role-based exercises  [wicys](https://www.wicys.org/resources/free-online-learning/) | **LabEx cybersecurity free tutorials** for beginner hands-on practice  [github](https://github.com/labex-labs/cybersecurity-free-tutorials) |
+| **Unit 2: CIA triad, physical security, physical attacks, physical controls** | **NIST online learning content** for security goals and controls  [nist](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content) | **GeeksforGeeks** for concise explanations of CIA triad, risk, access control, and monitoring | **NICE Challenge Project / Try Cyber-style scenario tasks** for defensive thinking  [wicys](https://www.wicys.org/resources/free-online-learning/) | **CSIRT-MU educational resources list** to reach more open labs and teaching material  [github](https://github.com/CSIRT-MU/edu-resources) |
+| **Unit 3: Network vulnerabilities, segmentation, firewalls, IDS/IPS** | **Open Security Training** for networking and security depth  [training.opensecurity](https://training.opensecurity.com) | **MIT OpenCourseWare** for university-style networking/security structure  [learn.mit](https://learn.mit.edu/c/unit/ocw?resource=3131) | **OverTheWire** for command-line/network/security problem solving  [github](https://github.com/Nickyie/Cybersecurity-Resources/blob/main/Free%20Labs%20to%20Practice%20your%20REDTEAM/BLUETEAM%20and%20CTF%20Skills%20.md) | **CSIRT-MU edu-resources** and **awesome-free-cybersecurity** lists for more open labs  [github](https://github.com/CSIRT-MU/edu-resources) |
+| **Unit 4: Device vulnerabilities, malware, authentication, hardening, endpoint detection** | **Cybrary free content** for device/security fundamentals  [cybrary](https://www.cybrary.it/free-content) | **NIST** for authentication, least privilege, hardening, and security controls  [nist](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content) | **Cybersecurity-free-tutorials (LabEx)** hands-on lessons  [github](https://github.com/labex-labs/cybersecurity-free-tutorials) | **LabEx hands-on labs repo** and **free cybersecurity resources repo**  [github](https://github.com/labex-labs/cybersecurity-free-tutorials) |
+| **Unit 5: App vulnerabilities, access control, crypto, PKI, app/data detection** | **OWASP** for application security and secure coding  [cs.wikipedia](https://cs.wikipedia.org/wiki/OWASP) | **PortSwigger Web Security Academy** for guided web security learning  [portswigger](https://portswigger.net/web-security) | **PortSwigger labs** for XSS, SQLi, auth, access control, SSRF, and more  [portswigger](https://portswigger.net/web-security) | **Cryptopals** for cryptography exercises, plus curated GitHub resource lists  [github](https://github.com/Nickyie/Cybersecurity-Resources/blob/main/Free%20Labs%20to%20Practice%20your%20REDTEAM/BLUETEAM%20and%20CTF%20Skills%20.md) |
+
+## Best open lab targets by topic
+
+- **Social engineering / awareness:** Try Cyber micro-challenges. [wicys](https://www.wicys.org/resources/free-online-learning/)
+- **Network and command-line security:** OverTheWire. [github](https://github.com/Nickyie/Cybersecurity-Resources/blob/main/Free%20Labs%20to%20Practice%20your%20REDTEAM/BLUETEAM%20and%20CTF%20Skills%20.md)
+- **Web vulnerabilities:** PortSwigger Web Security Academy. [portswigger](https://portswigger.net/web-security)
+- **Crypto:** Cryptopals. [github](https://github.com/Nickyie/Cybersecurity-Resources/blob/main/Free%20Labs%20to%20Practice%20your%20REDTEAM/BLUETEAM%20and%20CTF%20Skills%20.md)
+- **Broad beginner hands-on:** LabEx cybersecurity free tutorials. [github](https://github.com/labex-labs/cybersecurity-free-tutorials)
+- **Blue-team / detection practice:** LetsDefend resources list and NICE challenge material. [wicys](https://www.wicys.org/resources/free-online-learning/)
+
+## Best open-source companion lists
+
+Use these as your “resource hubs”:
+- **CSIRT-MU cybersecurity educational resources**. [github](https://github.com/CSIRT-MU/edu-resources)
+- **her0marodeur/awesome-free-cybersecurity**. [github](https://github.com/her0marodeur/awesome-free-cybersecurity)
+- **LetsDefend Free Cybersecurity Resources**. [github](https://github.com/LetsDefend/Free-Cybersecurity-Resources)
+- **LabEx free tutorials**. [github](https://github.com/labex-labs/cybersecurity-free-tutorials)

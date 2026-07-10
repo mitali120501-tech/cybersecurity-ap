@@ -1,0 +1,61 @@
+Below is a **full LO → source matrix** using **AP Cybersecurity only as the topic map** and **non-AP deep-study resources** as the actual teaching stack. I’ve prioritized open, university-style, reference-heavy, and practice-heavy sources rather than College Board material. [training.opensecurity](https://training.opensecurity.com)
+
+## Source legend
+- **OST** = Open Security Training [training.opensecurity](https://training.opensecurity.com)
+- **MIT OCW** = MIT OpenCourseWare [learn.mit](https://learn.mit.edu/c/unit/ocw?resource=3131)
+- **OWASP** = Open Web Application Security Project [cs.wikipedia](https://cs.wikipedia.org/wiki/OWASP)
+- **PSW** = PortSwigger Web Security Academy [portswigger](https://portswigger.net/web-security)
+- **NIST** = NIST online learning / guidance [nist](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content)
+- **Wikiversity** = open learning pages [en.wikiversity](https://en.wikiversity.org/wiki/Internet_Fundamentals/Security)
+- **Cybrary** = free content [cybrary](https://www.cybrary.it/free-content)
+- **SANS CA** = SANS Cyber Aces [github](https://github.com/LetsDefend/Free-Cybersecurity-Resources)
+- **GfG** = GeeksforGeeks reference reading
+- **Deep readings** = curated book/list sources and open textbooks [cybersecurityguide](https://cybersecurityguide.org/resources/reading-list/)
+
+## Unit 1 — Introduction to Security
+
+| LO cluster | Best deep source | Reference source | Practice source | Why this fits |
+|---|---|---|---|---|
+| Adversaries, motivations, threat landscape | **SANS CA**  [github](https://github.com/LetsDefend/Free-Cybersecurity-Resources) | **Wikiversity**  [en.wikiversity](https://en.wikiversity.org/wiki/Internet_Fundamentals/Security) | **Cybrary**  [cybrary](https://www.cybrary.it/free-content) | Clean intro to threat actors, motives, and basic security vocabulary. |
+| Social engineering | **MIT OCW**  [learn.mit](https://learn.mit.edu/c/unit/ocw?resource=3131) | **GfG** | **Cybrary**  [cybrary](https://www.cybrary.it/free-content) | Good for understanding human-factor attacks and defensive mindset. |
+| Password attacks and authentication basics | **SANS CA**  [github](https://github.com/LetsDefend/Free-Cybersecurity-Resources) | **NIST**  [nist](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content) | **Cybrary**  [cybrary](https://www.cybrary.it/free-content) | NIST gives the control logic; SANS/Cybrary give accessible depth. |
+| Public Wi‑Fi, wireless attack ideas | **OST**  [training.opensecurity](https://training.opensecurity.com) | **NIST**  [nist](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content) | **Wikiversity**  [en.wikiversity](https://en.wikiversity.org/wiki/Internet_Fundamentals/Security) | OST is stronger on technical foundations; NIST frames risk and controls. |
+| AI-assisted cyber attacks and defense | **MIT OCW**  [learn.mit](https://learn.mit.edu/c/unit/ocw?resource=3131) | **GfG** | **Cybrary**  [cybrary](https://www.cybrary.it/free-content) | Use as an emerging-threat topic with theory plus practical examples. |
+
+## Unit 2 — Securing Spaces
+
+| LO cluster | Best deep source | Reference source | Practice source | Why this fits |
+|---|---|---|---|---|
+| CIA triad, risk, physical security foundations | **NIST**  [nist](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content) | **Wikiversity**  [en.wikiversity](https://en.wikiversity.org/wiki/Internet_Fundamentals/Security) | **SANS CA**  [github](https://github.com/LetsDefend/Free-Cybersecurity-Resources) | Best for security goals, control thinking, and risk framing. |
+| Physical vulnerabilities and attacks | **MIT OCW**  [learn.mit](https://learn.mit.edu/c/unit/ocw?resource=3131) | **GfG** | **Cybrary**  [cybrary](https://www.cybrary.it/free-content) | Good for understanding how threats exploit real environments. |
+| Physical protections and layered controls | **NIST**  [nist](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content) | **GfG** | **Wikiversity**  [en.wikiversity](https://en.wikiversity.org/wiki/Security_and_Privacy_in_a_Networked_World) | NIST is strongest for controls, policies, and structured defenses. |
+| Detection in physical spaces | **NIST**  [nist](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content) | **Wikiversity**  [en.wikiversity](https://en.wikiversity.org/wiki/Internet_Fundamentals/Security) | **Cybrary**  [cybrary](https://www.cybrary.it/free-content) | Helps connect monitoring, alarms, logging, and response. |
+
+## Unit 3 — Securing Networks
+
+| LO cluster | Best deep source | Reference source | Practice source | Why this fits |
+|---|---|---|---|---|
+| Network fundamentals, topology, protocol risk | **OST**  [training.opensecurity](https://training.opensecurity.com) | **MIT OCW**  [learn.mit](https://learn.mit.edu/c/unit/ocw?resource=3131) | **SANS CA**  [github](https://github.com/LetsDefend/Free-Cybersecurity-Resources) | Best combination for serious network-security understanding. |
+| Network attacks, MITM, sniffing, DNS abuse | **OST**  [training.opensecurity](https://training.opensecurity.com) | **NIST**  [nist](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content) | **PSW**  [portswigger](https://portswigger.net/web-security) | NIST gives the defense lens; PSW gives applied security thinking. |
+| Segmentation and isolation | **NIST**  [nist](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content) | **GfG** | **Cybrary**  [cybrary](https://www.cybrary.it/free-content) | Good for turning architecture into practical controls. |
+| Firewalls and ACLs | **MIT OCW**  [learn.mit](https://learn.mit.edu/c/unit/ocw?resource=3131) | **NIST**  [nist](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content) | **SANS CA**  [github](https://github.com/LetsDefend/Free-Cybersecurity-Resources) | Strong for rules, filtering logic, and layered network defense. |
+| IDS/IPS and attack detection | **OST**  [training.opensecurity](https://training.opensecurity.com) | **NIST**  [nist](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content) | **Cybrary**  [cybrary](https://www.cybrary.it/free-content) | Best for detecting patterns, logs, and incident-response flow. |
+
+## Unit 4 — Securing Devices
+
+| LO cluster | Best deep source | Reference source | Practice source | Why this fits |
+|---|---|---|---|---|
+| Device vulnerabilities and malware | **OST**  [training.opensecurity](https://training.opensecurity.com) | **GfG** | **Cybrary**  [cybrary](https://www.cybrary.it/free-content) | Strong for endpoint threat understanding and defensive basics. |
+| Authentication, MFA, least privilege | **NIST**  [nist](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content) | **Wikiversity**  [en.wikiversity](https://en.wikiversity.org/wiki/Security_and_Privacy_in_a_Networked_World) | **SANS CA**  [github](https://github.com/LetsDefend/Free-Cybersecurity-Resources) | NIST is best for authentication and access-control thinking. |
+| Hardening and patching | **NIST**  [nist](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content) | **GfG** | **Cybrary**  [cybrary](https://www.cybrary.it/free-content) | Great for configuration, updates, and endpoint protection. |
+| Endpoint detection and compromise indicators | **OST**  [training.opensecurity](https://training.opensecurity.com) | **NIST**  [nist](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content) | **PSW**  [portswigger](https://portswigger.net/web-security) | Useful for logs, telemetry, and response-oriented study. |
+
+## Unit 5 — Securing Applications and Data
+
+| LO cluster | Best deep source | Reference source | Practice source | Why this fits |
+|---|---|---|---|---|
+| App vulnerabilities, input validation, XSS, SQLi | **OWASP**  [cs.wikipedia](https://cs.wikipedia.org/wiki/OWASP) | **GfG** | **PSW**  [portswigger](https://portswigger.net/web-security) | This is the strongest web-app security combination. |
+| Access control models, roles, permissions | **NIST**  [nist](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content) | **Wikiversity**  [en.wikiversity](https://en.wikiversity.org/wiki/Security_and_Privacy_in_a_Networked_World) | **Cybrary**  [cybrary](https://www.cybrary.it/free-content) | Best for policy-driven access control and governance concepts. |
+| Encryption, hashing, crypto fundamentals | **MIT OCW**  [learn.mit](https://learn.mit.edu/c/unit/ocw?resource=3131) | **Deep readings**  [cybersecurityguide](https://cybersecurityguide.org/resources/reading-list/) | **SANS CA**  [github](https://github.com/LetsDefend/Free-Cybersecurity-Resources) | Use open textbooks and reading lists for genuine depth. |
+| Public-key cryptography, RSA, signatures, PKI | **MIT OCW**  [learn.mit](https://learn.mit.edu/c/unit/ocw?resource=3131) | **NIST**  [nist](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content) | **GfG** | Best mix for theory, standards, and quick revision. |
+| Protecting and detecting app/data attacks | **OWASP**  [cs.wikipedia](https://cs.wikipedia.org/wiki/OWASP) | **NIST**  [nist](https://www.nist.gov/itl/applied-cybersecurity/nice/resources/online-learning-content) | **PSW**  [portswigger](https://portswigger.net/web-security) | Ideal for secure coding, monitoring, and hands-on web defense. |

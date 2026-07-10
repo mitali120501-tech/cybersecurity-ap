@@ -1,0 +1,10 @@
+# Lab 1.2.a — auth-log brute-force triage. Offline: image built locally / loaded from
+# vendor/images via the VM local registry; no internet pull at runtime.
+services:
+  app:
+    build: ./app
+    image: apcyber/1.2.a-app:local
+    ports:
+      - "8102:80"
+    environment:
+      - SEED=1337

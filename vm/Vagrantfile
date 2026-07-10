@@ -1,0 +1,39 @@
+# Vagrantfile — boots the self-hosted, settable AP Cyber course VM.
+# All knobs live in vm/course.config.yaml (the ONE settable file). Edit it, then `vagrant provision`.
+require 'yaml'
+
+cfg_path = File.join(File.dirname(__FILE__), 'course.config.yaml')
+CFG = File.exist?(cfg_path) ? YAML.load_file(cfg_path) : {}
+VM  = CFG['vm'] || {}
+PROV = CFG['provision'] || {}
+
+Vagrant.configure("2") do |config|
+  config.vm.box = VM['box'] || "ubuntu/jammy64"
+  config.vm.hostname = VM['hostname'] || "apcyber"
+
+  # the whole repo is mounted read/write so the VM serves local content + vendor mirror
+  config.vm.synced_folder "..", "/opt/apcyber"
+
+  # forward the configured ports (portal, mirror host, local registry, atom labs)
+  config.vm.network "forwarded_port", guest: (PROV['portal_port'] || 80), host: 8088
+  config.vm.network "forwarded_port", guest: (PROV['mirror_host_port'] || 8080), host: 8080
+  config.vm.network "forwarded_port", guest: (PROV['local_registry_port'] || 5000), host: 5000
+  # atom labs use 81xx; forward a small range
+  (8100..8110).each { |p| config.vm.network "forwarded_port", guest: p, host: p, auto_correct: true }
+
+  config.vm.provider "virtualbox" do |vb|
+    vb.cpus   = VM['cpus'] || 4
+    vb.memory = VM['memory_mb'] || 8192
+    vb.name   = VM['hostname'] || "apcyber"
+  end
+
+  # pass config-derived env into the provisioner so one file drives the whole setup
+  config.vm.provision "shell", path: "provision/setup.sh", env: {
+    "MODE"            => (CFG['mode'] || "instructor"),
+    "START_LABS"      => (PROV['start_labs'] ? "1" : "0"),
+    "MIRROR_PORT"     => (PROV['mirror_host_port'] || 8080).to_s,
+    "REGISTRY_PORT"   => (PROV['local_registry_port'] || 5000).to_s,
+    "PORTAL_PORT"     => (PROV['portal_port'] || 80).to_s,
+    "UNITS"           => (PROV['units'] || [1]).join(",")
+  }
+end

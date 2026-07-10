@@ -1,0 +1,24 @@
+# course.config.yaml — the ONE file that makes the VM "settable". vm/provision/ reads this.
+# Change a value, re-run `vagrant provision`, and the whole VM reconfigures.
+vm:
+  hostname: apcyber
+  cpus: 4
+  memory_mb: 8192
+  disk_gb: 60
+  box: ubuntu/jammy64
+
+mode: instructor          # instructor | student  (instructor exposes solution.md + answer keys)
+
+provision:
+  units: [1]              # which units to bring up (atoms come from curriculum/atoms.yaml)
+  start_labs: true        # docker compose up every atom with lab: true
+  mirror_host_port: 8080  # Caddy serves vendor/ at http://localhost:<port>
+  local_registry_port: 5000  # docker registry seeded from vendor/images
+  portal_port: 80         # the offline course portal
+
+# Collaborative blackbox wiring: pick the implementation for each blackbox id.
+# "reference" uses the atom's own solution.py; a path uses a student submission.
+# gen/assemble.py --from-config vm/course.config.yaml verifies each against its contract tests.
+blackbox_wiring:
+  1.1.a-tactic-detector: submissions/1.1.a-tactic-detector/alice/solution.py
+  # 1.2.a-authlog-parser: submissions/1.2.a-authlog-parser/alice/solution.py

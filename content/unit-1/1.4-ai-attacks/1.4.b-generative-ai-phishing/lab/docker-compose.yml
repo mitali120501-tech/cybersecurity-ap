@@ -1,0 +1,11 @@
+# Lab 1.4.b — prompt-injection against an LLM app. Offline: image built locally / loaded from
+# vendor/images via the VM local registry; no internet pull at runtime.
+services:
+  app:
+    build: ./app
+    image: apcyber/1.4.b-app:local      # saved to vendor/images by gen/mirror.py
+    ports:
+      - "8104:80"                          # 81<unit><nn> per atoms.yaml
+    environment:
+      - SEED=1337                              # deterministic scenario
+    # no external network needed; everything is local/synthetic

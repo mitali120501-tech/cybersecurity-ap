@@ -1,0 +1,11 @@
+id: "5.1.a-sqli-detector"
+kind: problem
+language: python3
+entry: "solve"
+signature: "solve(params: list[str]) -> list[str]"
+tests: "tests.py"
+reference: "solution.py"
+allow_deps: []
+swap:
+  impl_env: "IMPL"
+  run: "python -m pytest tests.py -q"

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!-- Offline course portal. Loads data.js (window.ATOMS) — no fetch, works on file:// and via the
+     VM's local host. Theme per THEME.md (Win95 + light Linux toggle, no emoji/icons). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AP Cybersecurity - Course Portal</title>
+<link rel="stylesheet" href="../assets/theme/theme.css">
+<style>
+.wrap{max-width:980px;margin:16px auto;padding:0 12px;}
+.topic{margin:14px 0;}
+.topic h2{font-size:14px;margin:0;padding:4px 8px;}
+table{border-collapse:collapse;width:100%;font-size:13px;}
+th,td{border:1px solid #808080;padding:4px 8px;text-align:left;}
+.theme-linux th,.theme-linux td{border:1px solid #ccc;}
+th{background:var(--win-face);}
+td.id{font-family:var(--mono-font);white-space:nowrap;}
+a.launch{margin-right:6px;}
+.bar{display:flex;justify-content:space-between;align-items:center;}
+.legend{font-size:12px;color:var(--muted);}
+</style>
+</head>
+<body class="theme-win">
+<div class="wrap">
+  <div class="window">
+    <div class="titlebar"><span>AP Cybersecurity - Course Portal</span><span class="controls">[_][^][X]</span></div>
+    <div class="window-body">
+      <div class="bar">
+        <span class="legend">Offline launcher. Every link is local. Click an atom's Sim / Problem / Lesson / Quiz.</span>
+        <button class="btn" onclick="document.body.classList.toggle('theme-win');document.body.classList.toggle('theme-linux');">Toggle theme</button>
+      </div>
+      <div id="list"></div>
+    </div>
+  </div>
+</div>
+<script src="data.js"></script>
+<script>
+(function(){
+  var atoms = window.ATOMS || [];
+  var byTopic = {};
+  atoms.forEach(function(a){ (byTopic[a.topic] = byTopic[a.topic] || []).push(a); });
+  var html = "";
+  Object.keys(byTopic).forEach(function(topic){
+    html += '<div class="topic window"><div class="titlebar"><span>'+esc(topic)+'</span><span class="controls">[ ]</span></div>'+
+            '<table><tr><th>Atom</th><th>Objective</th><th>LO</th><th>Launch</th></tr>';
+    byTopic[topic].forEach(function(a){
+      var base = "../" + a.path + "/";
+      var lab = a.lab ? ' &#9474; <a class="launch" href="http://localhost:'+a.port+'">Lab:'+a.port+'</a>' : '';
+      html += '<tr><td class="id">'+esc(a.id)+'</td><td>'+esc(a.bullet)+'</td><td>'+a.lo.join(" ")+'</td>'+
+              '<td><a class="launch" href="'+base+'sim.html">Sim</a>'+
+              '<a class="launch" href="'+base+'problem/prompt.md">Problem</a>'+
+              '<a class="launch" href="'+base+'atom.md">Lesson</a>'+
+              '<a class="launch" href="'+base+'quiz.yaml">Quiz</a>'+lab+'</td></tr>';
+    });
+    html += '</table></div>';
+  });
+  document.getElementById("list").innerHTML = html || "<p>Run <code>python gen/export.py</code> to populate data.js.</p>";
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+})();
+</script>
+</body>
+</html>

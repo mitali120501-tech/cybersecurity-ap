@@ -1,0 +1,977 @@
+[
+  {
+    "topic": "1.1 Understanding Social Engineering",
+    "unit": 1,
+    "slides": [
+      {
+        "title": "1.1 Understanding Social Engineering",
+        "subtitle": "AP Cybersecurity - Unit 1",
+        "bullets": []
+      },
+      {
+        "title": "1.1.a - Psychological tactics (intimidation, urgency, authority, scarcity)",
+        "subtitle": "LO 1.1.A, 1.1.B  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: Psychological tactics (intimidation, urgency, authority, scarcity)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "1.1.b - Elicitation; malicious links and files",
+        "subtitle": "LO 1.1.A, 1.1.C  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: Elicitation; malicious links and files",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "1.1.c - Email, text, and social media attacks",
+        "subtitle": "LO 1.1.A, 1.1.C  |  Analyze Risk, Detect Attacks",
+        "bullets": [
+          "Learning objective: Email, text, and social media attacks",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / GeeksforGeeks"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "1.2 Suspicious Wi-Fi Login",
+    "unit": 1,
+    "slides": [
+      {
+        "title": "1.2 Suspicious Wi-Fi Login",
+        "subtitle": "AP Cybersecurity - Unit 1",
+        "bullets": []
+      },
+      {
+        "title": "1.2.a - Password-attack signs (failed attempts, unusual times, unknown devices)",
+        "subtitle": "LO 1.2.A  |  Detect Attacks",
+        "bullets": [
+          "Learning objective: Password-attack signs (failed attempts, unusual times, unknown devices)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: SANS Cyber Aces / NIST"
+        ]
+      },
+      {
+        "title": "1.2.b - Weak authentication patterns; adversary dictionary construction",
+        "subtitle": "LO 1.2.B  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: Weak authentication patterns; adversary dictionary construction",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: SANS Cyber Aces / NIST"
+        ]
+      },
+      {
+        "title": "1.2.c - Strengthening authentication: length/complexity, randomness, MFA",
+        "subtitle": "LO 1.2.C  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Strengthening authentication: length/complexity, randomness, MFA",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / NIST SP 800-63B"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "1.3 The Dangers of Public Wi-Fi",
+    "unit": 1,
+    "slides": [
+      {
+        "title": "1.3 The Dangers of Public Wi-Fi",
+        "subtitle": "AP Cybersecurity - Unit 1",
+        "bullets": []
+      },
+      {
+        "title": "1.3.a - Adversary skill levels (low-skilled vs high-skilled / zero-days); motivation",
+        "subtitle": "LO 1.3.A  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: Adversary skill levels (low-skilled vs high-skilled / zero-days); motivation",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: Open Security Training / NIST"
+        ]
+      },
+      {
+        "title": "1.3.b - Evil twin attack",
+        "subtitle": "LO 1.3.B  |  Analyze Risk, Detect Attacks",
+        "bullets": [
+          "Learning objective: Evil twin attack",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: Open Security Training / NIST"
+        ]
+      },
+      {
+        "title": "1.3.c - Jamming / denial-of-service attack",
+        "subtitle": "LO 1.3.B  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: Jamming / denial-of-service attack",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: Open Security Training / NIST"
+        ]
+      },
+      {
+        "title": "1.3.d - War driving; protecting yourself (verify SSIDs, avoid open networks, VPN)",
+        "subtitle": "LO 1.3.B, 1.3.C  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: War driving; protecting yourself (verify SSIDs, avoid open networks, VPN)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: Open Security Training / NIST"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "1.4 AI-Based Cybersecurity Attacks",
+    "unit": 1,
+    "slides": [
+      {
+        "title": "1.4 AI-Based Cybersecurity Attacks",
+        "subtitle": "AP Cybersecurity - Unit 1",
+        "bullets": []
+      },
+      {
+        "title": "1.4.a - Voice/image cloning for impersonation",
+        "subtitle": "LO 1.4.A  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: Voice/image cloning for impersonation",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "1.4.b - Generative-AI phishing; prompt injection against LLM apps",
+        "subtitle": "LO 1.4.A  |  Analyze Risk, Mitigate Risk",
+        "bullets": [
+          "Learning objective: Generative-AI phishing; prompt injection against LLM apps",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / OWASP LLM Top 10"
+        ]
+      },
+      {
+        "title": "1.4.c - Prompt extraction of sensitive info",
+        "subtitle": "LO 1.4.A  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: Prompt extraction of sensitive info",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / OWASP LLM Top 10"
+        ]
+      },
+      {
+        "title": "1.4.d - False information in LLM training sets (data poisoning)",
+        "subtitle": "LO 1.4.A  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: False information in LLM training sets (data poisoning)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "1.4.e - AI reconnaissance and enhanced malware coding; defenses (shared secrets, MFA, verify output)",
+        "subtitle": "LO 1.4.A, 1.4.B  |  Analyze Risk, Mitigate Risk",
+        "bullets": [
+          "Learning objective: AI reconnaissance and enhanced malware coding; defenses (shared secrets, MFA, verify output)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / GeeksforGeeks"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "1.5 Leveraging AI in Cyber Defense",
+    "unit": 1,
+    "slides": [
+      {
+        "title": "1.5 Leveraging AI in Cyber Defense",
+        "subtitle": "AP Cybersecurity - Unit 1",
+        "bullets": []
+      },
+      {
+        "title": "1.5.a - AI reviewing security configurations",
+        "subtitle": "LO 1.5.A  |  Mitigate Risk, Collaborate",
+        "bullets": [
+          "Learning objective: AI reviewing security configurations",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "1.5.b - AI analyzing code for vulnerabilities",
+        "subtitle": "LO 1.5.A  |  Detect Attacks, Collaborate",
+        "bullets": [
+          "Learning objective: AI analyzing code for vulnerabilities",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "1.5.c - AI suggesting detection rules",
+        "subtitle": "LO 1.5.A  |  Detect Attacks",
+        "bullets": [
+          "Learning objective: AI suggesting detection rules",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "1.5.d - Faster, more accurate threat detection and response",
+        "subtitle": "LO 1.5.B  |  Detect Attacks, Collaborate",
+        "bullets": [
+          "Learning objective: Faster, more accurate threat detection and response",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / GeeksforGeeks"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "2.1 Cyber Foundations",
+    "unit": 2,
+    "slides": [
+      {
+        "title": "2.1 Cyber Foundations",
+        "subtitle": "AP Cybersecurity - Unit 2",
+        "bullets": []
+      },
+      {
+        "title": "2.1.a - CIA triad: confidentiality, integrity, availability",
+        "subtitle": "LO 2.1.A  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: CIA triad: confidentiality, integrity, availability",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / Wikiversity"
+        ]
+      },
+      {
+        "title": "2.1.b - Threat actors and their motivations",
+        "subtitle": "LO 2.1.B  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: Threat actors and their motivations",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / Wikiversity"
+        ]
+      },
+      {
+        "title": "2.1.c - Risk language: likelihood, impact, and security goals",
+        "subtitle": "LO 2.1.C  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: Risk language: likelihood, impact, and security goals",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / Wikiversity"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "2.2 Physical Vulnerabilities and Attacks",
+    "unit": 2,
+    "slides": [
+      {
+        "title": "2.2 Physical Vulnerabilities and Attacks",
+        "subtitle": "AP Cybersecurity - Unit 2",
+        "bullets": []
+      },
+      {
+        "title": "2.2.a - Unauthorized physical access (tailgating, piggybacking, lock bypass)",
+        "subtitle": "LO 2.2.A, 2.2.B  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: Unauthorized physical access (tailgating, piggybacking, lock bypass)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "2.2.b - Environmental vulnerabilities (power, HVAC, fire, water)",
+        "subtitle": "LO 2.2.A  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: Environmental vulnerabilities (power, HVAC, fire, water)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "2.2.c - Device theft and tampering",
+        "subtitle": "LO 2.2.B, 2.2.C  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: Device theft and tampering",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / GeeksforGeeks"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "2.3 Protecting Physical Spaces",
+    "unit": 2,
+    "slides": [
+      {
+        "title": "2.3 Protecting Physical Spaces",
+        "subtitle": "AP Cybersecurity - Unit 2",
+        "bullets": []
+      },
+      {
+        "title": "2.3.a - Physical access controls (locks, badges, biometrics, mantraps)",
+        "subtitle": "LO 2.3.A  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Physical access controls (locks, badges, biometrics, mantraps)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "2.3.b - Surveillance systems (CCTV, monitoring)",
+        "subtitle": "LO 2.3.A  |  Mitigate Risk, Detect Attacks",
+        "bullets": [
+          "Learning objective: Surveillance systems (CCTV, monitoring)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "2.3.c - Security guards and layered defense-in-depth",
+        "subtitle": "LO 2.3.B  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Security guards and layered defense-in-depth",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "2.3.d - Environmental controls (HVAC, fire suppression, power)",
+        "subtitle": "LO 2.3.C  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Environmental controls (HVAC, fire suppression, power)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / GeeksforGeeks"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "2.4 Detecting Physical Attacks",
+    "unit": 2,
+    "slides": [
+      {
+        "title": "2.4 Detecting Physical Attacks",
+        "subtitle": "AP Cybersecurity - Unit 2",
+        "bullets": []
+      },
+      {
+        "title": "2.4.a - Access logs and monitoring",
+        "subtitle": "LO 2.4.A  |  Detect Attacks",
+        "bullets": [
+          "Learning objective: Access logs and monitoring",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / Wikiversity"
+        ]
+      },
+      {
+        "title": "2.4.b - Alarm systems",
+        "subtitle": "LO 2.4.B  |  Detect Attacks",
+        "bullets": [
+          "Learning objective: Alarm systems",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / Wikiversity"
+        ]
+      },
+      {
+        "title": "2.4.c - Motion detectors and sensor-based detection",
+        "subtitle": "LO 2.4.B, 2.4.C  |  Detect Attacks",
+        "bullets": [
+          "Learning objective: Motion detectors and sensor-based detection",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / Wikiversity"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "3.1 Network Vulnerabilities and Attacks",
+    "unit": 3,
+    "slides": [
+      {
+        "title": "3.1 Network Vulnerabilities and Attacks",
+        "subtitle": "AP Cybersecurity - Unit 3",
+        "bullets": []
+      },
+      {
+        "title": "3.1.a - TCP/IP fundamentals and network topology flaws",
+        "subtitle": "LO 3.1.A  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: TCP/IP fundamentals and network topology flaws",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: Open Security Training / MIT OCW"
+        ]
+      },
+      {
+        "title": "3.1.b - DNS attacks (spoofing, cache poisoning)",
+        "subtitle": "LO 3.1.A, 3.1.B  |  Analyze Risk, Detect Attacks",
+        "bullets": [
+          "Learning objective: DNS attacks (spoofing, cache poisoning)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: Open Security Training / MIT OCW"
+        ]
+      },
+      {
+        "title": "3.1.c - Man-in-the-middle and ARP spoofing",
+        "subtitle": "LO 3.1.B  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: Man-in-the-middle and ARP spoofing",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: Open Security Training / MIT OCW"
+        ]
+      },
+      {
+        "title": "3.1.d - Packet capture and traffic sniffing",
+        "subtitle": "LO 3.1.B, 3.1.C  |  Detect Attacks",
+        "bullets": [
+          "Learning objective: Packet capture and traffic sniffing",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: Open Security Training / MIT OCW"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "3.2 Protecting Networks: Managerial & Wireless Security",
+    "unit": 3,
+    "slides": [
+      {
+        "title": "3.2 Protecting Networks: Managerial & Wireless Security",
+        "subtitle": "AP Cybersecurity - Unit 3",
+        "bullets": []
+      },
+      {
+        "title": "3.2.a - Wi-Fi basics and wireless security protocols (WPA2/WPA3)",
+        "subtitle": "LO 3.2.A  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Wi-Fi basics and wireless security protocols (WPA2/WPA3)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "3.2.b - Managerial controls and security policies",
+        "subtitle": "LO 3.2.A, 3.2.B  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Managerial controls and security policies",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "3.2.c - Layered network defense overview",
+        "subtitle": "LO 3.2.B, 3.2.C  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Layered network defense overview",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / GeeksforGeeks"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "3.3 Protecting Networks: Segmentation",
+    "unit": 3,
+    "slides": [
+      {
+        "title": "3.3 Protecting Networks: Segmentation",
+        "subtitle": "AP Cybersecurity - Unit 3",
+        "bullets": []
+      },
+      {
+        "title": "3.3.a - VLANs and network segmentation",
+        "subtitle": "LO 3.3.A  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: VLANs and network segmentation",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "3.3.b - Traffic isolation and zero-trust segmentation",
+        "subtitle": "LO 3.3.B, 3.3.C  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Traffic isolation and zero-trust segmentation",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / GeeksforGeeks"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "3.4 Protecting Networks: Firewalls",
+    "unit": 3,
+    "slides": [
+      {
+        "title": "3.4 Protecting Networks: Firewalls",
+        "subtitle": "AP Cybersecurity - Unit 3",
+        "bullets": []
+      },
+      {
+        "title": "3.4.a - Firewall types (stateful vs. stateless)",
+        "subtitle": "LO 3.4.A  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Firewall types (stateful vs. stateless)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / NIST"
+        ]
+      },
+      {
+        "title": "3.4.b - Firewall rules and access control lists (ACLs)",
+        "subtitle": "LO 3.4.B, 3.4.C  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Firewall rules and access control lists (ACLs)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / NIST"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "3.5 Detecting Network Attacks",
+    "unit": 3,
+    "slides": [
+      {
+        "title": "3.5 Detecting Network Attacks",
+        "subtitle": "AP Cybersecurity - Unit 3",
+        "bullets": []
+      },
+      {
+        "title": "3.5.a - Intrusion detection and prevention systems (IDS/IPS)",
+        "subtitle": "LO 3.5.A  |  Detect Attacks",
+        "bullets": [
+          "Learning objective: Intrusion detection and prevention systems (IDS/IPS)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: Open Security Training / NIST"
+        ]
+      },
+      {
+        "title": "3.5.b - Network monitoring and traffic analysis",
+        "subtitle": "LO 3.5.B  |  Detect Attacks",
+        "bullets": [
+          "Learning objective: Network monitoring and traffic analysis",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: Open Security Training / NIST"
+        ]
+      },
+      {
+        "title": "3.5.c - Incident response sequence",
+        "subtitle": "LO 3.5.C  |  Detect Attacks, Collaborate",
+        "bullets": [
+          "Learning objective: Incident response sequence",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: Open Security Training / NIST"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "4.1 Device Vulnerabilities and Attacks",
+    "unit": 4,
+    "slides": [
+      {
+        "title": "4.1 Device Vulnerabilities and Attacks",
+        "subtitle": "AP Cybersecurity - Unit 4",
+        "bullets": []
+      },
+      {
+        "title": "4.1.a - Malware types (viruses, worms, trojans, ransomware)",
+        "subtitle": "LO 4.1.A, 4.1.B  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: Malware types (viruses, worms, trojans, ransomware)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: Open Security Training / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "4.1.b - Device tampering and physical compromise",
+        "subtitle": "LO 4.1.B  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: Device tampering and physical compromise",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: Open Security Training / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "4.1.c - IoT device vulnerabilities",
+        "subtitle": "LO 4.1.A, 4.1.C  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: IoT device vulnerabilities",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: Open Security Training / GeeksforGeeks"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "4.2 Authentication",
+    "unit": 4,
+    "slides": [
+      {
+        "title": "4.2 Authentication",
+        "subtitle": "AP Cybersecurity - Unit 4",
+        "bullets": []
+      },
+      {
+        "title": "4.2.a - Passwords and password policies",
+        "subtitle": "LO 4.2.A  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Passwords and password policies",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / Wikiversity"
+        ]
+      },
+      {
+        "title": "4.2.b - Multi-factor authentication",
+        "subtitle": "LO 4.2.A, 4.2.B  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Multi-factor authentication",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / Wikiversity"
+        ]
+      },
+      {
+        "title": "4.2.c - Session security",
+        "subtitle": "LO 4.2.B  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Session security",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / Wikiversity"
+        ]
+      },
+      {
+        "title": "4.2.d - Least privilege and access control models",
+        "subtitle": "LO 4.2.B, 4.2.C  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Least privilege and access control models",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / Wikiversity"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "4.3 Protecting Devices",
+    "unit": 4,
+    "slides": [
+      {
+        "title": "4.3 Protecting Devices",
+        "subtitle": "AP Cybersecurity - Unit 4",
+        "bullets": []
+      },
+      {
+        "title": "4.3.a - Device hardening",
+        "subtitle": "LO 4.3.A  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Device hardening",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "4.3.b - Antivirus and endpoint protection",
+        "subtitle": "LO 4.3.A, 4.3.B  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Antivirus and endpoint protection",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "4.3.c - Patching and regular updates",
+        "subtitle": "LO 4.3.B, 4.3.C  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Patching and regular updates",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / GeeksforGeeks"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "4.4 Detecting Attacks on Devices",
+    "unit": 4,
+    "slides": [
+      {
+        "title": "4.4 Detecting Attacks on Devices",
+        "subtitle": "AP Cybersecurity - Unit 4",
+        "bullets": []
+      },
+      {
+        "title": "4.4.a - Endpoint detection and response (EDR)",
+        "subtitle": "LO 4.4.A  |  Detect Attacks",
+        "bullets": [
+          "Learning objective: Endpoint detection and response (EDR)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: Open Security Training / NIST"
+        ]
+      },
+      {
+        "title": "4.4.b - Log analysis",
+        "subtitle": "LO 4.4.B  |  Detect Attacks",
+        "bullets": [
+          "Learning objective: Log analysis",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: Open Security Training / NIST"
+        ]
+      },
+      {
+        "title": "4.4.c - Identifying compromised devices (indicators of compromise)",
+        "subtitle": "LO 4.4.B, 4.4.C  |  Detect Attacks",
+        "bullets": [
+          "Learning objective: Identifying compromised devices (indicators of compromise)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: Open Security Training / NIST"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "5.1 Application and Data Vulnerabilities and Attacks",
+    "unit": 5,
+    "slides": [
+      {
+        "title": "5.1 Application and Data Vulnerabilities and Attacks",
+        "subtitle": "AP Cybersecurity - Unit 5",
+        "bullets": []
+      },
+      {
+        "title": "5.1.a - SQL injection",
+        "subtitle": "LO 5.1.A, 5.1.B  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: SQL injection",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: OWASP / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "5.1.b - Cross-site scripting (XSS)",
+        "subtitle": "LO 5.1.A, 5.1.B  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: Cross-site scripting (XSS)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: OWASP / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "5.1.c - API vulnerabilities",
+        "subtitle": "LO 5.1.B  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: API vulnerabilities",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: OWASP / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "5.1.d - Data breaches and their impact",
+        "subtitle": "LO 5.1.C  |  Analyze Risk",
+        "bullets": [
+          "Learning objective: Data breaches and their impact",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: OWASP / GeeksforGeeks"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "5.2 Protecting Applications and Data: Access Controls",
+    "unit": 5,
+    "slides": [
+      {
+        "title": "5.2 Protecting Applications and Data: Access Controls",
+        "subtitle": "AP Cybersecurity - Unit 5",
+        "bullets": []
+      },
+      {
+        "title": "5.2.a - Access control models (RBAC, DAC, MAC)",
+        "subtitle": "LO 5.2.A  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Access control models (RBAC, DAC, MAC)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / Wikiversity"
+        ]
+      },
+      {
+        "title": "5.2.b - Roles, permissions, and least privilege",
+        "subtitle": "LO 5.2.A, 5.2.B  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Roles, permissions, and least privilege",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / Wikiversity"
+        ]
+      },
+      {
+        "title": "5.2.c - Credential theft prevention and lateral movement",
+        "subtitle": "LO 5.2.B, 5.2.C  |  Mitigate Risk, Detect Attacks",
+        "bullets": [
+          "Learning objective: Credential theft prevention and lateral movement",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: NIST / Wikiversity"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "5.3 Protecting Stored Data with Cryptography",
+    "unit": 5,
+    "slides": [
+      {
+        "title": "5.3 Protecting Stored Data with Cryptography",
+        "subtitle": "AP Cybersecurity - Unit 5",
+        "bullets": []
+      },
+      {
+        "title": "5.3.a - Encryption vs. hashing",
+        "subtitle": "LO 5.3.A  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Encryption vs. hashing",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / Deep readings"
+        ]
+      },
+      {
+        "title": "5.3.b - Symmetric encryption and key management",
+        "subtitle": "LO 5.3.A, 5.3.B  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Symmetric encryption and key management",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / Deep readings"
+        ]
+      },
+      {
+        "title": "5.3.c - Integrity and authenticity (HMAC)",
+        "subtitle": "LO 5.3.B, 5.3.C  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Integrity and authenticity (HMAC)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / Deep readings"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "5.4 Asymmetric Cryptography",
+    "unit": 5,
+    "slides": [
+      {
+        "title": "5.4 Asymmetric Cryptography",
+        "subtitle": "AP Cybersecurity - Unit 5",
+        "bullets": []
+      },
+      {
+        "title": "5.4.a - Public/private key pairs",
+        "subtitle": "LO 5.4.A  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Public/private key pairs",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / NIST"
+        ]
+      },
+      {
+        "title": "5.4.b - RSA algorithm",
+        "subtitle": "LO 5.4.A, 5.4.B  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: RSA algorithm",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / NIST"
+        ]
+      },
+      {
+        "title": "5.4.c - Digital signatures",
+        "subtitle": "LO 5.4.B  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Digital signatures",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / NIST"
+        ]
+      },
+      {
+        "title": "5.4.d - PKI and digital certificates",
+        "subtitle": "LO 5.4.B, 5.4.C  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: PKI and digital certificates",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: MIT OCW / NIST"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "5.5 Protecting Applications",
+    "unit": 5,
+    "slides": [
+      {
+        "title": "5.5 Protecting Applications",
+        "subtitle": "AP Cybersecurity - Unit 5",
+        "bullets": []
+      },
+      {
+        "title": "5.5.a - Input validation and sanitization",
+        "subtitle": "LO 5.5.A  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Input validation and sanitization",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: OWASP / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "5.5.b - Secure coding practices",
+        "subtitle": "LO 5.5.A, 5.5.B  |  Mitigate Risk",
+        "bullets": [
+          "Learning objective: Secure coding practices",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: OWASP / GeeksforGeeks"
+        ]
+      },
+      {
+        "title": "5.5.c - Application security testing (SAST/DAST)",
+        "subtitle": "LO 5.5.B, 5.5.C  |  Detect Attacks, Mitigate Risk",
+        "bullets": [
+          "Learning objective: Application security testing (SAST/DAST)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: OWASP / GeeksforGeeks"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "5.6 Detecting Attacks on Data and Applications",
+    "unit": 5,
+    "slides": [
+      {
+        "title": "5.6 Detecting Attacks on Data and Applications",
+        "subtitle": "AP Cybersecurity - Unit 5",
+        "bullets": []
+      },
+      {
+        "title": "5.6.a - Application monitoring and logging",
+        "subtitle": "LO 5.6.A  |  Detect Attacks",
+        "bullets": [
+          "Learning objective: Application monitoring and logging",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: OWASP / NIST"
+        ]
+      },
+      {
+        "title": "5.6.b - Data loss detection (DLP)",
+        "subtitle": "LO 5.6.B  |  Detect Attacks",
+        "bullets": [
+          "Learning objective: Data loss detection (DLP)",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: OWASP / NIST"
+        ]
+      },
+      {
+        "title": "5.6.c - Digital evidence analysis and attack classification",
+        "subtitle": "LO 5.6.B, 5.6.C  |  Detect Attacks, Collaborate",
+        "bullets": [
+          "Learning objective: Digital evidence analysis and attack classification",
+          "Try the simulation (sim.html) and the coding problem.",
+          "Sources: OWASP / NIST"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,74 @@
+sources:
+- id: labex-cybersecurity-free-tutorials
+  type: repo
+  url: https://github.com/labex-labs/cybersecurity-free-tutorials
+  pin: 2bd5af1deaa60a09f59c8b28e15548cbd3ba4ee1
+  license: see repo LICENSE
+  local: vendor/repos/labex-cybersecurity-free-tutorials
+  cited_by:
+  - 1.1.a
+  - 1.1.b
+  - 1.1.c
+- id: letsdefend-free-resources
+  type: repo
+  url: https://github.com/LetsDefend/Free-Cybersecurity-Resources
+  pin: e5aa53bcdb34f66ded2614f8cde639aa2cfbfea7
+  license: see repo LICENSE
+  local: vendor/repos/letsdefend-free-resources
+  cited_by:
+  - 1.2.a
+  - 1.2.b
+  - 1.2.c
+  - 1.5.a
+  - 1.5.b
+  - 1.5.c
+  - 1.5.d
+- id: csirt-mu-edu-resources
+  type: repo
+  url: https://github.com/CSIRT-MU/edu-resources
+  pin: c6c535fb448576302beaa41a8bde72ff53778995
+  license: see repo LICENSE
+  local: vendor/repos/csirt-mu-edu-resources
+  cited_by:
+  - 1.3.a
+  - 1.3.b
+  - 1.3.c
+  - 1.3.d
+- id: awesome-free-cybersecurity
+  type: repo
+  url: https://github.com/her0marodeur/awesome-free-cybersecurity
+  pin: 2c18706b7054b17635014a12c91839ca2c5b529a
+  license: see repo LICENSE
+  local: vendor/repos/awesome-free-cybersecurity
+  cited_by:
+  - 1.4.a
+  - 1.4.b
+  - 1.4.c
+  - 1.4.d
+  - 1.4.e
+- id: portswigger-web-security-academy
+  type: rebuilt
+  url: https://portswigger.net/web-security
+  license: not redistributed; rebuilt equivalents authored locally
+  local: content/**/sim.html + content/**/lab
+  cited_by:
+  - unit-5 (next pass)
+- id: cybrary-free
+  type: rebuilt
+  url: https://www.cybrary.it/free-content
+  license: not redistributed; rebuilt equivalents authored locally
+  local: content/**/sim.html
+  cited_by:
+  - 1.1.a
+  - 1.1.b
+  - 1.1.c
+  - 1.4.*
+- id: mit-ocw-notes
+  type: web
+  url: https://ocw.mit.edu
+  license: CC BY-NC-SA (verify per course); store notes only
+  local: vendor/web/mit-ocw
+  cited_by:
+  - 1.1.*
+  - 1.4.*
+  - 1.5.*

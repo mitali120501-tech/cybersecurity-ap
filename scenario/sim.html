@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<!-- Operation Quiet Harbor - single-file offline scenario driver. No network. Themed per THEME.md
+     (Win95 frame + green-on-black terminal). Embeds a compact slice of the Meridian world; the
+     "mhsec" toolkit responses are simulated deterministically in-browser. No emoji/icons. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operation Quiet Harbor - Meridian Health</title>
+<style>
+:root{--bg:#fff;--fg:#000;--win-face:#c0c0c0;--win-light:#fff;--win-shadow:#808080;--win-dark:#000;
+  --win-title:#000080;--win-title-fg:#fff;--term-bg:#000;--term-fg:#00ff00;--term-dim:#00aa00;
+  --ui-font:"MS Sans Serif",Tahoma,Geneva,system-ui,sans-serif;
+  --mono-font:"Consolas","Lucida Console","DejaVu Sans Mono","Courier New",monospace;}
+html,body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--ui-font);font-size:14px;}
+.theme-linux{--win-face:#f5f5f5;--win-title:#f5f5f5;--win-title-fg:#000;}
+.wrap{max-width:900px;margin:16px auto;padding:0 12px;}
+.window{background:var(--win-face);padding:2px;border:2px solid;
+  border-color:var(--win-light) var(--win-dark) var(--win-dark) var(--win-light);}
+.theme-linux .window{border:1px solid #ccc;}
+.titlebar{background:var(--win-title);color:var(--win-title-fg);font-weight:bold;padding:3px 6px;
+  display:flex;justify-content:space-between;}
+.titlebar .controls{font-family:var(--mono-font);}
+.body{background:var(--bg);padding:12px;}
+.btn{font-family:var(--ui-font);background:var(--win-face);padding:4px 12px;cursor:pointer;margin:2px;
+  border:2px solid;border-color:var(--win-light) var(--win-dark) var(--win-dark) var(--win-light);}
+.btn:active{border-color:var(--win-shadow) var(--win-light) var(--win-light) var(--win-shadow);}
+.theme-linux .btn{border:1px solid #ccc;border-radius:3px;background:#fff;}
+.term{background:#000;color:#00ff00;font-family:var(--mono-font);padding:10px;white-space:pre-wrap;
+  line-height:1.35;min-height:280px;max-height:380px;overflow:auto;}
+.term .p{color:#00aa00;} .term .hl{color:#7fffd4;} .term .warn{color:#ffd75f;}
+.stages{font-family:var(--mono-font);margin-top:10px;}
+.stages .done{color:#008000;font-weight:bold;} .stages .lock{color:#888;}
+.statusbar{font-family:var(--mono-font);background:var(--win-face);padding:4px 8px;margin-top:8px;
+  border:2px solid;border-color:var(--win-shadow) var(--win-light) var(--win-light) var(--win-shadow);}
+h1{font-size:16px;margin:0 0 6px;}
+</style>
+</head>
+<body class="theme-win">
+<div class="wrap">
+  <div style="margin-bottom:8px"><button class="btn" onclick="tt()">Toggle theme (Win 95 / Linux)</button></div>
+  <div class="window">
+    <div class="titlebar"><span>Operation Quiet Harbor - Meridian Health SOC</span><span class="controls">[_][^][X]</span></div>
+    <div class="body">
+      <h1>You are the defender. Operate mhsec against Meridian to reconstruct and stop the intrusion.</h1>
+      <div>
+        <button class="btn" onclick="run('help')">help</button>
+        <button class="btn" onclick="run('scan')">mhsec scan</button>
+        <button class="btn" onclick="run('loganalyze')">mhsec loganalyze</button>
+        <button class="btn" onclick="run('phish')">mhsec phish</button>
+        <button class="btn" onclick="run('ir')">mhsec ir</button>
+      </div>
+      <div class="term" id="term"><span class="p">meridian-soc:~$</span> help
+Type a tool above. Goal: complete Stage 1 (recon) and Stage 2 (entry).</div>
+      <div class="stages" id="stages"></div>
+      <div class="statusbar" id="bar">STAGES 0 / 2 complete</div>
+    </div>
+  </div>
+</div>
+<script>
+function tt(){document.body.classList.toggle('theme-win');document.body.classList.toggle('theme-linux');}
+
+/* compact slice of the Meridian world (full data in scenario/world/) */
+var W={
+  hosts:[{ip:"203.0.113.10",name:"portal-web",subnet:"DMZ",risky:[]},
+         {ip:"203.0.113.11",name:"vpn-gw",subnet:"DMZ",risky:[]},
+         {ip:"10.30.2.50",name:"pacs",subnet:"CLINICAL",risky:["telnet","dicom"]},
+         {ip:"10.20.1.10",name:"dc01",subnet:"CORP",risky:["smb"]}],
+  spray:{ip:"198.51.100.77",users:12,fails:72},
+  phish:{id:"M999",from:"it-support@meridian-health-portal.com",to:"mara.nguyen@meridian-health.org",
+         indicators:["authority","credential-link","lookalike-domain","urgency"]},
+  ir:{victim:"mara.nguyen@meridian-health.org",entry:"M999",src:"198.51.100.77"}
+};
+var done={1:false,2:false};
+function out(s){var t=document.getElementById('term');t.innerHTML+='\n<span class="p">meridian-soc:~$</span> '+s;t.scrollTop=t.scrollHeight;}
+function pr(s){var t=document.getElementById('term');t.innerHTML+='\n'+s;t.scrollTop=t.scrollHeight;}
+
+function run(cmd){
+  out(cmd);
+  if(cmd==='help'){pr('tools: scan | loganalyze | phish | ir');return;}
+  if(cmd==='scan'){
+    W.hosts.forEach(function(h){pr('  '+h.ip+'  <span class="hl">'+h.name+'</span> ['+h.subnet+']'+
+      (h.risky.length?'  <span class="warn">risky: '+h.risky.join(",")+'</span>':''));});
+    pr('STAGE 1: DMZ patient portal (portal-web) + legacy CLINICAL host (pacs/telnet) identified.');
+    done[1]=true; refresh();
+  } else if(cmd==='loganalyze'){
+    pr('  <span class="warn">password spray</span> src='+W.spray.ip+'  users='+W.spray.users+'  fails='+W.spray.fails);
+    pr('  -> recommend: lockout policy + MFA (see Unit 4).');
+  } else if(cmd==='phish'){
+    pr('  <span class="warn">malicious email</span> '+W.phish.id+'  from='+W.phish.from);
+    pr('  indicators: <span class="hl">'+W.phish.indicators.join(", ")+'</span>');
+    pr('  tactic: lookalike domain + urgency + borrowed authority + credential-harvest link.');
+    pr('STAGE 2: breach email identified. Harden: reset creds, enable MFA, block lookalike domain, train user.');
+    done[2]=true; refresh();
+  } else if(cmd==='ir'){
+    pr('  victim='+W.ir.victim+'  entry_email='+W.ir.entry+'  compromised_login_src='+W.ir.src);
+    pr('  after-action: see scenario/INSTRUCTOR.md');
+  }
+}
+function refresh(){
+  var n=(done[1]?1:0)+(done[2]?1:0);
+  document.getElementById('bar').textContent='STAGES '+n+' / 2 complete'+(n===2?'  -- Operation Quiet Harbor (Unit 1 portion) CLEARED':'');
+  document.getElementById('stages').innerHTML=
+    '<div class="'+(done[1]?'done':'lock')+'">Stage 1 Recon ........ '+(done[1]?'CLEARED':'run mhsec scan')+'</div>'+
+    '<div class="'+(done[2]?'done':'lock')+'">Stage 2 Entry ........ '+(done[2]?'CLEARED':'run mhsec phish')+'</div>'+
+    '<div class="lock">Stage 3-7 ............ locked (unlock with Units 3-5)</div>';
+}
+refresh();
+</script>
+</body>
+</html>

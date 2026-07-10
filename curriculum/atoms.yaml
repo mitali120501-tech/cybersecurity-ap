@@ -1,0 +1,945 @@
+# MASTER ATOM REGISTRY — single source of truth for the atomization.
+# Edited ONLY by the Foundation/Tooling lane. Content lanes read their rows.
+# Schema per atom:
+#   id, unit, topic, topic_slug, slug, bullet, lo[], skills[], sources{deep,reference,practice,repo},
+#   lab(bool), port(if lab), status{lesson,sim,problem,quiz,activity,blackbox}
+# status values: todo | wip | done
+meta:
+  course: "AP Career Kickstart Cybersecurity"
+  grain: "subtopic-bullet"
+  built_this_pass: ["unit-1"]
+  skills: ["Analyze Risk", "Mitigate Risk", "Detect Attacks", "Collaborate"]
+
+atoms:
+  # ===================== UNIT 1 — Introduction to Security =====================
+  # --- Topic 1.1 Understanding Social Engineering ---
+  - id: "1.1.a"
+    unit: 1
+    topic: "1.1 Understanding Social Engineering"
+    topic_slug: "1.1-social-engineering"
+    slug: "1.1.a-psychological-tactics"
+    bullet: "Psychological tactics (intimidation, urgency, authority, scarcity)"
+    lo: ["1.1.A", "1.1.B"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "MIT OCW", reference: "GeeksforGeeks", practice: "Cybrary / Try Cyber", repo: "labex-labs/cybersecurity-free-tutorials" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "1.1.b"
+    unit: 1
+    topic: "1.1 Understanding Social Engineering"
+    topic_slug: "1.1-social-engineering"
+    slug: "1.1.b-elicitation-malicious-links"
+    bullet: "Elicitation; malicious links and files"
+    lo: ["1.1.A", "1.1.C"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "MIT OCW", reference: "GeeksforGeeks", practice: "Cybrary / Try Cyber", repo: "labex-labs/cybersecurity-free-tutorials" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "1.1.c"
+    unit: 1
+    topic: "1.1 Understanding Social Engineering"
+    topic_slug: "1.1-social-engineering"
+    slug: "1.1.c-email-text-social-attacks"
+    bullet: "Email, text, and social media attacks"
+    lo: ["1.1.A", "1.1.C"]
+    skills: ["Analyze Risk", "Detect Attacks"]
+    sources: { deep: "MIT OCW", reference: "GeeksforGeeks", practice: "Cybrary / Try Cyber", repo: "labex-labs/cybersecurity-free-tutorials" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+
+  # --- Topic 1.2 Suspicious Wi-Fi Login ---
+  - id: "1.2.a"
+    unit: 1
+    topic: "1.2 Suspicious Wi-Fi Login"
+    topic_slug: "1.2-suspicious-wifi-login"
+    slug: "1.2.a-password-attack-signs"
+    bullet: "Password-attack signs (failed attempts, unusual times, unknown devices)"
+    lo: ["1.2.A"]
+    skills: ["Detect Attacks"]
+    sources: { deep: "SANS Cyber Aces", reference: "NIST", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: true
+    port: 8102
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "1.2.b"
+    unit: 1
+    topic: "1.2 Suspicious Wi-Fi Login"
+    topic_slug: "1.2-suspicious-wifi-login"
+    slug: "1.2.b-weak-auth-patterns"
+    bullet: "Weak authentication patterns; adversary dictionary construction"
+    lo: ["1.2.B"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "SANS Cyber Aces", reference: "NIST", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "1.2.c"
+    unit: 1
+    topic: "1.2 Suspicious Wi-Fi Login"
+    topic_slug: "1.2-suspicious-wifi-login"
+    slug: "1.2.c-mfa-implementation"
+    bullet: "Strengthening authentication: length/complexity, randomness, MFA"
+    lo: ["1.2.C"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "NIST", reference: "NIST SP 800-63B", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+
+  # --- Topic 1.3 The Dangers of Public Wi-Fi ---
+  - id: "1.3.a"
+    unit: 1
+    topic: "1.3 The Dangers of Public Wi-Fi"
+    topic_slug: "1.3-public-wifi"
+    slug: "1.3.a-adversary-skill-levels"
+    bullet: "Adversary skill levels (low-skilled vs high-skilled / zero-days); motivation"
+    lo: ["1.3.A"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "Open Security Training", reference: "NIST", practice: "Wikiversity", repo: "CSIRT-MU/edu-resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "1.3.b"
+    unit: 1
+    topic: "1.3 The Dangers of Public Wi-Fi"
+    topic_slug: "1.3-public-wifi"
+    slug: "1.3.b-evil-twin"
+    bullet: "Evil twin attack"
+    lo: ["1.3.B"]
+    skills: ["Analyze Risk", "Detect Attacks"]
+    sources: { deep: "Open Security Training", reference: "NIST", practice: "Wikiversity", repo: "CSIRT-MU/edu-resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "1.3.c"
+    unit: 1
+    topic: "1.3 The Dangers of Public Wi-Fi"
+    topic_slug: "1.3-public-wifi"
+    slug: "1.3.c-jamming-dos"
+    bullet: "Jamming / denial-of-service attack"
+    lo: ["1.3.B"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "Open Security Training", reference: "NIST", practice: "Wikiversity", repo: "CSIRT-MU/edu-resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "1.3.d"
+    unit: 1
+    topic: "1.3 The Dangers of Public Wi-Fi"
+    topic_slug: "1.3-public-wifi"
+    slug: "1.3.d-war-driving"
+    bullet: "War driving; protecting yourself (verify SSIDs, avoid open networks, VPN)"
+    lo: ["1.3.B", "1.3.C"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "Open Security Training", reference: "NIST", practice: "Wikiversity", repo: "CSIRT-MU/edu-resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+
+  # --- Topic 1.4 AI-Based Cybersecurity Attacks ---
+  - id: "1.4.a"
+    unit: 1
+    topic: "1.4 AI-Based Cybersecurity Attacks"
+    topic_slug: "1.4-ai-attacks"
+    slug: "1.4.a-voice-image-cloning"
+    bullet: "Voice/image cloning for impersonation"
+    lo: ["1.4.A"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "MIT OCW", reference: "GeeksforGeeks", practice: "Cybrary", repo: "her0marodeur/awesome-free-cybersecurity" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "1.4.b"
+    unit: 1
+    topic: "1.4 AI-Based Cybersecurity Attacks"
+    topic_slug: "1.4-ai-attacks"
+    slug: "1.4.b-generative-ai-phishing"
+    bullet: "Generative-AI phishing; prompt injection against LLM apps"
+    lo: ["1.4.A"]
+    skills: ["Analyze Risk", "Mitigate Risk"]
+    sources: { deep: "MIT OCW", reference: "OWASP LLM Top 10", practice: "Cybrary", repo: "her0marodeur/awesome-free-cybersecurity" }
+    lab: true
+    port: 8104
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "1.4.c"
+    unit: 1
+    topic: "1.4 AI-Based Cybersecurity Attacks"
+    topic_slug: "1.4-ai-attacks"
+    slug: "1.4.c-prompt-extraction"
+    bullet: "Prompt extraction of sensitive info"
+    lo: ["1.4.A"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "MIT OCW", reference: "OWASP LLM Top 10", practice: "Cybrary", repo: "her0marodeur/awesome-free-cybersecurity" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "1.4.d"
+    unit: 1
+    topic: "1.4 AI-Based Cybersecurity Attacks"
+    topic_slug: "1.4-ai-attacks"
+    slug: "1.4.d-false-info-training"
+    bullet: "False information in LLM training sets (data poisoning)"
+    lo: ["1.4.A"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "MIT OCW", reference: "GeeksforGeeks", practice: "Cybrary", repo: "her0marodeur/awesome-free-cybersecurity" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "1.4.e"
+    unit: 1
+    topic: "1.4 AI-Based Cybersecurity Attacks"
+    topic_slug: "1.4-ai-attacks"
+    slug: "1.4.e-ai-recon-malware"
+    bullet: "AI reconnaissance and enhanced malware coding; defenses (shared secrets, MFA, verify output)"
+    lo: ["1.4.A", "1.4.B"]
+    skills: ["Analyze Risk", "Mitigate Risk"]
+    sources: { deep: "MIT OCW", reference: "GeeksforGeeks", practice: "Cybrary", repo: "her0marodeur/awesome-free-cybersecurity" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+
+  # --- Topic 1.5 Leveraging AI in Cyber Defense ---
+  - id: "1.5.a"
+    unit: 1
+    topic: "1.5 Leveraging AI in Cyber Defense"
+    topic_slug: "1.5-ai-defense"
+    slug: "1.5.a-ai-reviewing-configs"
+    bullet: "AI reviewing security configurations"
+    lo: ["1.5.A"]
+    skills: ["Mitigate Risk", "Collaborate"]
+    sources: { deep: "MIT OCW", reference: "GeeksforGeeks", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "1.5.b"
+    unit: 1
+    topic: "1.5 Leveraging AI in Cyber Defense"
+    topic_slug: "1.5-ai-defense"
+    slug: "1.5.b-ai-analyzing-code"
+    bullet: "AI analyzing code for vulnerabilities"
+    lo: ["1.5.A"]
+    skills: ["Detect Attacks", "Collaborate"]
+    sources: { deep: "MIT OCW", reference: "GeeksforGeeks", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "1.5.c"
+    unit: 1
+    topic: "1.5 Leveraging AI in Cyber Defense"
+    topic_slug: "1.5-ai-defense"
+    slug: "1.5.c-ai-detection-rules"
+    bullet: "AI suggesting detection rules"
+    lo: ["1.5.A"]
+    skills: ["Detect Attacks"]
+    sources: { deep: "MIT OCW", reference: "GeeksforGeeks", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "1.5.d"
+    unit: 1
+    topic: "1.5 Leveraging AI in Cyber Defense"
+    topic_slug: "1.5-ai-defense"
+    slug: "1.5.d-faster-detection-response"
+    bullet: "Faster, more accurate threat detection and response"
+    lo: ["1.5.B"]
+    skills: ["Detect Attacks", "Collaborate"]
+    sources: { deep: "MIT OCW", reference: "GeeksforGeeks", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+
+
+  # ===================== UNIT 2 — Securing Spaces =====================
+  # --- Topic 2.1 Cyber Foundations ---
+  - id: "2.1.a"
+    unit: 2
+    topic: "2.1 Cyber Foundations"
+    topic_slug: "2.1-cyber-foundations"
+    slug: "2.1.a-cia-triad"
+    bullet: "CIA triad: confidentiality, integrity, availability"
+    lo: ["2.1.A"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "NIST", reference: "Wikiversity", practice: "SANS Cyber Aces", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "2.1.b"
+    unit: 2
+    topic: "2.1 Cyber Foundations"
+    topic_slug: "2.1-cyber-foundations"
+    slug: "2.1.b-threat-actors"
+    bullet: "Threat actors and their motivations"
+    lo: ["2.1.B"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "NIST", reference: "Wikiversity", practice: "SANS Cyber Aces", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "2.1.c"
+    unit: 2
+    topic: "2.1 Cyber Foundations"
+    topic_slug: "2.1-cyber-foundations"
+    slug: "2.1.c-risk-likelihood-impact"
+    bullet: "Risk language: likelihood, impact, and security goals"
+    lo: ["2.1.C"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "NIST", reference: "Wikiversity", practice: "SANS Cyber Aces", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  # --- Topic 2.2 Physical Vulnerabilities and Attacks ---
+  - id: "2.2.a"
+    unit: 2
+    topic: "2.2 Physical Vulnerabilities and Attacks"
+    topic_slug: "2.2-physical-vulnerabilities"
+    slug: "2.2.a-unauthorized-access"
+    bullet: "Unauthorized physical access (tailgating, piggybacking, lock bypass)"
+    lo: ["2.2.A", "2.2.B"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "MIT OCW", reference: "GeeksforGeeks", practice: "Cybrary", repo: "her0marodeur/awesome-free-cybersecurity" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "2.2.b"
+    unit: 2
+    topic: "2.2 Physical Vulnerabilities and Attacks"
+    topic_slug: "2.2-physical-vulnerabilities"
+    slug: "2.2.b-environmental-vulnerabilities"
+    bullet: "Environmental vulnerabilities (power, HVAC, fire, water)"
+    lo: ["2.2.A"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "MIT OCW", reference: "GeeksforGeeks", practice: "Cybrary", repo: "her0marodeur/awesome-free-cybersecurity" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "2.2.c"
+    unit: 2
+    topic: "2.2 Physical Vulnerabilities and Attacks"
+    topic_slug: "2.2-physical-vulnerabilities"
+    slug: "2.2.c-device-theft-tampering"
+    bullet: "Device theft and tampering"
+    lo: ["2.2.B", "2.2.C"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "MIT OCW", reference: "GeeksforGeeks", practice: "Cybrary", repo: "her0marodeur/awesome-free-cybersecurity" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  # --- Topic 2.3 Protecting Physical Spaces ---
+  - id: "2.3.a"
+    unit: 2
+    topic: "2.3 Protecting Physical Spaces"
+    topic_slug: "2.3-protecting-physical-spaces"
+    slug: "2.3.a-physical-access-controls"
+    bullet: "Physical access controls (locks, badges, biometrics, mantraps)"
+    lo: ["2.3.A"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "NIST", reference: "GeeksforGeeks", practice: "Wikiversity", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "2.3.b"
+    unit: 2
+    topic: "2.3 Protecting Physical Spaces"
+    topic_slug: "2.3-protecting-physical-spaces"
+    slug: "2.3.b-surveillance-systems"
+    bullet: "Surveillance systems (CCTV, monitoring)"
+    lo: ["2.3.A"]
+    skills: ["Mitigate Risk", "Detect Attacks"]
+    sources: { deep: "NIST", reference: "GeeksforGeeks", practice: "Wikiversity", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "2.3.c"
+    unit: 2
+    topic: "2.3 Protecting Physical Spaces"
+    topic_slug: "2.3-protecting-physical-spaces"
+    slug: "2.3.c-layered-personnel-controls"
+    bullet: "Security guards and layered defense-in-depth"
+    lo: ["2.3.B"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "NIST", reference: "GeeksforGeeks", practice: "Wikiversity", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "2.3.d"
+    unit: 2
+    topic: "2.3 Protecting Physical Spaces"
+    topic_slug: "2.3-protecting-physical-spaces"
+    slug: "2.3.d-environmental-controls"
+    bullet: "Environmental controls (HVAC, fire suppression, power)"
+    lo: ["2.3.C"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "NIST", reference: "GeeksforGeeks", practice: "Wikiversity", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  # --- Topic 2.4 Detecting Physical Attacks ---
+  - id: "2.4.a"
+    unit: 2
+    topic: "2.4 Detecting Physical Attacks"
+    topic_slug: "2.4-detecting-physical-attacks"
+    slug: "2.4.a-access-logs-monitoring"
+    bullet: "Access logs and monitoring"
+    lo: ["2.4.A"]
+    skills: ["Detect Attacks"]
+    sources: { deep: "NIST", reference: "Wikiversity", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "2.4.b"
+    unit: 2
+    topic: "2.4 Detecting Physical Attacks"
+    topic_slug: "2.4-detecting-physical-attacks"
+    slug: "2.4.b-alarm-systems"
+    bullet: "Alarm systems"
+    lo: ["2.4.B"]
+    skills: ["Detect Attacks"]
+    sources: { deep: "NIST", reference: "Wikiversity", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "2.4.c"
+    unit: 2
+    topic: "2.4 Detecting Physical Attacks"
+    topic_slug: "2.4-detecting-physical-attacks"
+    slug: "2.4.c-motion-sensor-detection"
+    bullet: "Motion detectors and sensor-based detection"
+    lo: ["2.4.B", "2.4.C"]
+    skills: ["Detect Attacks"]
+    sources: { deep: "NIST", reference: "Wikiversity", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+
+  # ===================== UNIT 3 — Securing Networks =====================
+  # --- Topic 3.1 Network Vulnerabilities and Attacks ---
+  - id: "3.1.a"
+    unit: 3
+    topic: "3.1 Network Vulnerabilities and Attacks"
+    topic_slug: "3.1-network-vulnerabilities"
+    slug: "3.1.a-tcpip-topology"
+    bullet: "TCP/IP fundamentals and network topology flaws"
+    lo: ["3.1.A"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "Open Security Training", reference: "MIT OCW", practice: "SANS Cyber Aces", repo: "CSIRT-MU/edu-resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "3.1.b"
+    unit: 3
+    topic: "3.1 Network Vulnerabilities and Attacks"
+    topic_slug: "3.1-network-vulnerabilities"
+    slug: "3.1.b-dns-attacks"
+    bullet: "DNS attacks (spoofing, cache poisoning)"
+    lo: ["3.1.A", "3.1.B"]
+    skills: ["Analyze Risk", "Detect Attacks"]
+    sources: { deep: "Open Security Training", reference: "MIT OCW", practice: "SANS Cyber Aces", repo: "CSIRT-MU/edu-resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "3.1.c"
+    unit: 3
+    topic: "3.1 Network Vulnerabilities and Attacks"
+    topic_slug: "3.1-network-vulnerabilities"
+    slug: "3.1.c-man-in-the-middle"
+    bullet: "Man-in-the-middle and ARP spoofing"
+    lo: ["3.1.B"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "Open Security Training", reference: "MIT OCW", practice: "SANS Cyber Aces", repo: "CSIRT-MU/edu-resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "3.1.d"
+    unit: 3
+    topic: "3.1 Network Vulnerabilities and Attacks"
+    topic_slug: "3.1-network-vulnerabilities"
+    slug: "3.1.d-packet-capture"
+    bullet: "Packet capture and traffic sniffing"
+    lo: ["3.1.B", "3.1.C"]
+    skills: ["Detect Attacks"]
+    sources: { deep: "Open Security Training", reference: "MIT OCW", practice: "SANS Cyber Aces", repo: "CSIRT-MU/edu-resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  # --- Topic 3.2 Protecting Networks: Managerial & Wireless Security ---
+  - id: "3.2.a"
+    unit: 3
+    topic: "3.2 Protecting Networks: Managerial & Wireless Security"
+    topic_slug: "3.2-network-managerial-wireless"
+    slug: "3.2.a-wifi-wireless-protocols"
+    bullet: "Wi-Fi basics and wireless security protocols (WPA2/WPA3)"
+    lo: ["3.2.A"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "NIST", reference: "GeeksforGeeks", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "3.2.b"
+    unit: 3
+    topic: "3.2 Protecting Networks: Managerial & Wireless Security"
+    topic_slug: "3.2-network-managerial-wireless"
+    slug: "3.2.b-managerial-policies"
+    bullet: "Managerial controls and security policies"
+    lo: ["3.2.A", "3.2.B"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "NIST", reference: "GeeksforGeeks", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "3.2.c"
+    unit: 3
+    topic: "3.2 Protecting Networks: Managerial & Wireless Security"
+    topic_slug: "3.2-network-managerial-wireless"
+    slug: "3.2.c-layered-network-defense"
+    bullet: "Layered network defense overview"
+    lo: ["3.2.B", "3.2.C"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "NIST", reference: "GeeksforGeeks", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  # --- Topic 3.3 Protecting Networks: Segmentation ---
+  - id: "3.3.a"
+    unit: 3
+    topic: "3.3 Protecting Networks: Segmentation"
+    topic_slug: "3.3-network-segmentation"
+    slug: "3.3.a-vlans-segmentation"
+    bullet: "VLANs and network segmentation"
+    lo: ["3.3.A"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "NIST", reference: "GeeksforGeeks", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "3.3.b"
+    unit: 3
+    topic: "3.3 Protecting Networks: Segmentation"
+    topic_slug: "3.3-network-segmentation"
+    slug: "3.3.b-traffic-isolation"
+    bullet: "Traffic isolation and zero-trust segmentation"
+    lo: ["3.3.B", "3.3.C"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "NIST", reference: "GeeksforGeeks", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  # --- Topic 3.4 Protecting Networks: Firewalls ---
+  - id: "3.4.a"
+    unit: 3
+    topic: "3.4 Protecting Networks: Firewalls"
+    topic_slug: "3.4-network-firewalls"
+    slug: "3.4.a-firewall-types"
+    bullet: "Firewall types (stateful vs. stateless)"
+    lo: ["3.4.A"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "MIT OCW", reference: "NIST", practice: "SANS Cyber Aces", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "3.4.b"
+    unit: 3
+    topic: "3.4 Protecting Networks: Firewalls"
+    topic_slug: "3.4-network-firewalls"
+    slug: "3.4.b-firewall-rules-acls"
+    bullet: "Firewall rules and access control lists (ACLs)"
+    lo: ["3.4.B", "3.4.C"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "MIT OCW", reference: "NIST", practice: "SANS Cyber Aces", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  # --- Topic 3.5 Detecting Network Attacks ---
+  - id: "3.5.a"
+    unit: 3
+    topic: "3.5 Detecting Network Attacks"
+    topic_slug: "3.5-detecting-network-attacks"
+    slug: "3.5.a-ids-ips"
+    bullet: "Intrusion detection and prevention systems (IDS/IPS)"
+    lo: ["3.5.A"]
+    skills: ["Detect Attacks"]
+    sources: { deep: "Open Security Training", reference: "NIST", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "3.5.b"
+    unit: 3
+    topic: "3.5 Detecting Network Attacks"
+    topic_slug: "3.5-detecting-network-attacks"
+    slug: "3.5.b-network-monitoring"
+    bullet: "Network monitoring and traffic analysis"
+    lo: ["3.5.B"]
+    skills: ["Detect Attacks"]
+    sources: { deep: "Open Security Training", reference: "NIST", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "3.5.c"
+    unit: 3
+    topic: "3.5 Detecting Network Attacks"
+    topic_slug: "3.5-detecting-network-attacks"
+    slug: "3.5.c-incident-response"
+    bullet: "Incident response sequence"
+    lo: ["3.5.C"]
+    skills: ["Detect Attacks", "Collaborate"]
+    sources: { deep: "Open Security Training", reference: "NIST", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+
+  # ===================== UNIT 4 — Securing Devices =====================
+  # --- Topic 4.1 Device Vulnerabilities and Attacks ---
+  - id: "4.1.a"
+    unit: 4
+    topic: "4.1 Device Vulnerabilities and Attacks"
+    topic_slug: "4.1-device-vulnerabilities"
+    slug: "4.1.a-malware-types"
+    bullet: "Malware types (viruses, worms, trojans, ransomware)"
+    lo: ["4.1.A", "4.1.B"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "Open Security Training", reference: "GeeksforGeeks", practice: "Cybrary", repo: "her0marodeur/awesome-free-cybersecurity" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "4.1.b"
+    unit: 4
+    topic: "4.1 Device Vulnerabilities and Attacks"
+    topic_slug: "4.1-device-vulnerabilities"
+    slug: "4.1.b-device-tampering"
+    bullet: "Device tampering and physical compromise"
+    lo: ["4.1.B"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "Open Security Training", reference: "GeeksforGeeks", practice: "Cybrary", repo: "her0marodeur/awesome-free-cybersecurity" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "4.1.c"
+    unit: 4
+    topic: "4.1 Device Vulnerabilities and Attacks"
+    topic_slug: "4.1-device-vulnerabilities"
+    slug: "4.1.c-iot-vulnerabilities"
+    bullet: "IoT device vulnerabilities"
+    lo: ["4.1.A", "4.1.C"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "Open Security Training", reference: "GeeksforGeeks", practice: "Cybrary", repo: "her0marodeur/awesome-free-cybersecurity" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  # --- Topic 4.2 Authentication ---
+  - id: "4.2.a"
+    unit: 4
+    topic: "4.2 Authentication"
+    topic_slug: "4.2-authentication"
+    slug: "4.2.a-passwords-policies"
+    bullet: "Passwords and password policies"
+    lo: ["4.2.A"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "NIST", reference: "Wikiversity", practice: "SANS Cyber Aces", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "4.2.b"
+    unit: 4
+    topic: "4.2 Authentication"
+    topic_slug: "4.2-authentication"
+    slug: "4.2.b-mfa"
+    bullet: "Multi-factor authentication"
+    lo: ["4.2.A", "4.2.B"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "NIST", reference: "Wikiversity", practice: "SANS Cyber Aces", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "4.2.c"
+    unit: 4
+    topic: "4.2 Authentication"
+    topic_slug: "4.2-authentication"
+    slug: "4.2.c-session-security"
+    bullet: "Session security"
+    lo: ["4.2.B"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "NIST", reference: "Wikiversity", practice: "SANS Cyber Aces", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "4.2.d"
+    unit: 4
+    topic: "4.2 Authentication"
+    topic_slug: "4.2-authentication"
+    slug: "4.2.d-least-privilege-models"
+    bullet: "Least privilege and access control models"
+    lo: ["4.2.B", "4.2.C"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "NIST", reference: "Wikiversity", practice: "SANS Cyber Aces", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  # --- Topic 4.3 Protecting Devices ---
+  - id: "4.3.a"
+    unit: 4
+    topic: "4.3 Protecting Devices"
+    topic_slug: "4.3-protecting-devices"
+    slug: "4.3.a-device-hardening"
+    bullet: "Device hardening"
+    lo: ["4.3.A"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "NIST", reference: "GeeksforGeeks", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "4.3.b"
+    unit: 4
+    topic: "4.3 Protecting Devices"
+    topic_slug: "4.3-protecting-devices"
+    slug: "4.3.b-endpoint-protection"
+    bullet: "Antivirus and endpoint protection"
+    lo: ["4.3.A", "4.3.B"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "NIST", reference: "GeeksforGeeks", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "4.3.c"
+    unit: 4
+    topic: "4.3 Protecting Devices"
+    topic_slug: "4.3-protecting-devices"
+    slug: "4.3.c-patching-updates"
+    bullet: "Patching and regular updates"
+    lo: ["4.3.B", "4.3.C"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "NIST", reference: "GeeksforGeeks", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  # --- Topic 4.4 Detecting Attacks on Devices ---
+  - id: "4.4.a"
+    unit: 4
+    topic: "4.4 Detecting Attacks on Devices"
+    topic_slug: "4.4-detecting-device-attacks"
+    slug: "4.4.a-endpoint-detection"
+    bullet: "Endpoint detection and response (EDR)"
+    lo: ["4.4.A"]
+    skills: ["Detect Attacks"]
+    sources: { deep: "Open Security Training", reference: "NIST", practice: "PortSwigger", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "4.4.b"
+    unit: 4
+    topic: "4.4 Detecting Attacks on Devices"
+    topic_slug: "4.4-detecting-device-attacks"
+    slug: "4.4.b-log-analysis"
+    bullet: "Log analysis"
+    lo: ["4.4.B"]
+    skills: ["Detect Attacks"]
+    sources: { deep: "Open Security Training", reference: "NIST", practice: "PortSwigger", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "4.4.c"
+    unit: 4
+    topic: "4.4 Detecting Attacks on Devices"
+    topic_slug: "4.4-detecting-device-attacks"
+    slug: "4.4.c-compromise-indicators"
+    bullet: "Identifying compromised devices (indicators of compromise)"
+    lo: ["4.4.B", "4.4.C"]
+    skills: ["Detect Attacks"]
+    sources: { deep: "Open Security Training", reference: "NIST", practice: "PortSwigger", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+
+  # ===================== UNIT 5 — Securing Applications and Data =====================
+  # --- Topic 5.1 Application and Data Vulnerabilities and Attacks ---
+  - id: "5.1.a"
+    unit: 5
+    topic: "5.1 Application and Data Vulnerabilities and Attacks"
+    topic_slug: "5.1-app-data-vulnerabilities"
+    slug: "5.1.a-sql-injection"
+    bullet: "SQL injection"
+    lo: ["5.1.A", "5.1.B"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "OWASP", reference: "GeeksforGeeks", practice: "PortSwigger", repo: "OWASP/wstg" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "5.1.b"
+    unit: 5
+    topic: "5.1 Application and Data Vulnerabilities and Attacks"
+    topic_slug: "5.1-app-data-vulnerabilities"
+    slug: "5.1.b-xss"
+    bullet: "Cross-site scripting (XSS)"
+    lo: ["5.1.A", "5.1.B"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "OWASP", reference: "GeeksforGeeks", practice: "PortSwigger", repo: "OWASP/wstg" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "5.1.c"
+    unit: 5
+    topic: "5.1 Application and Data Vulnerabilities and Attacks"
+    topic_slug: "5.1-app-data-vulnerabilities"
+    slug: "5.1.c-api-vulnerabilities"
+    bullet: "API vulnerabilities"
+    lo: ["5.1.B"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "OWASP", reference: "GeeksforGeeks", practice: "PortSwigger", repo: "OWASP/wstg" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "5.1.d"
+    unit: 5
+    topic: "5.1 Application and Data Vulnerabilities and Attacks"
+    topic_slug: "5.1-app-data-vulnerabilities"
+    slug: "5.1.d-data-breaches"
+    bullet: "Data breaches and their impact"
+    lo: ["5.1.C"]
+    skills: ["Analyze Risk"]
+    sources: { deep: "OWASP", reference: "GeeksforGeeks", practice: "PortSwigger", repo: "OWASP/wstg" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  # --- Topic 5.2 Protecting Applications and Data: Access Controls ---
+  - id: "5.2.a"
+    unit: 5
+    topic: "5.2 Protecting Applications and Data: Access Controls"
+    topic_slug: "5.2-access-controls"
+    slug: "5.2.a-access-control-models"
+    bullet: "Access control models (RBAC, DAC, MAC)"
+    lo: ["5.2.A"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "NIST", reference: "Wikiversity", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "5.2.b"
+    unit: 5
+    topic: "5.2 Protecting Applications and Data: Access Controls"
+    topic_slug: "5.2-access-controls"
+    slug: "5.2.b-roles-permissions"
+    bullet: "Roles, permissions, and least privilege"
+    lo: ["5.2.A", "5.2.B"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "NIST", reference: "Wikiversity", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "5.2.c"
+    unit: 5
+    topic: "5.2 Protecting Applications and Data: Access Controls"
+    topic_slug: "5.2-access-controls"
+    slug: "5.2.c-credential-theft-lateral"
+    bullet: "Credential theft prevention and lateral movement"
+    lo: ["5.2.B", "5.2.C"]
+    skills: ["Mitigate Risk", "Detect Attacks"]
+    sources: { deep: "NIST", reference: "Wikiversity", practice: "Cybrary", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  # --- Topic 5.3 Protecting Stored Data with Cryptography ---
+  - id: "5.3.a"
+    unit: 5
+    topic: "5.3 Protecting Stored Data with Cryptography"
+    topic_slug: "5.3-stored-data-cryptography"
+    slug: "5.3.a-encryption-vs-hashing"
+    bullet: "Encryption vs. hashing"
+    lo: ["5.3.A"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "MIT OCW", reference: "Deep readings", practice: "SANS Cyber Aces", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "5.3.b"
+    unit: 5
+    topic: "5.3 Protecting Stored Data with Cryptography"
+    topic_slug: "5.3-stored-data-cryptography"
+    slug: "5.3.b-symmetric-key-management"
+    bullet: "Symmetric encryption and key management"
+    lo: ["5.3.A", "5.3.B"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "MIT OCW", reference: "Deep readings", practice: "SANS Cyber Aces", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "5.3.c"
+    unit: 5
+    topic: "5.3 Protecting Stored Data with Cryptography"
+    topic_slug: "5.3-stored-data-cryptography"
+    slug: "5.3.c-integrity-authenticity"
+    bullet: "Integrity and authenticity (HMAC)"
+    lo: ["5.3.B", "5.3.C"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "MIT OCW", reference: "Deep readings", practice: "SANS Cyber Aces", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  # --- Topic 5.4 Asymmetric Cryptography ---
+  - id: "5.4.a"
+    unit: 5
+    topic: "5.4 Asymmetric Cryptography"
+    topic_slug: "5.4-asymmetric-cryptography"
+    slug: "5.4.a-key-pairs"
+    bullet: "Public/private key pairs"
+    lo: ["5.4.A"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "MIT OCW", reference: "NIST", practice: "GeeksforGeeks", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "5.4.b"
+    unit: 5
+    topic: "5.4 Asymmetric Cryptography"
+    topic_slug: "5.4-asymmetric-cryptography"
+    slug: "5.4.b-rsa"
+    bullet: "RSA algorithm"
+    lo: ["5.4.A", "5.4.B"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "MIT OCW", reference: "NIST", practice: "GeeksforGeeks", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "5.4.c"
+    unit: 5
+    topic: "5.4 Asymmetric Cryptography"
+    topic_slug: "5.4-asymmetric-cryptography"
+    slug: "5.4.c-digital-signatures"
+    bullet: "Digital signatures"
+    lo: ["5.4.B"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "MIT OCW", reference: "NIST", practice: "GeeksforGeeks", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "5.4.d"
+    unit: 5
+    topic: "5.4 Asymmetric Cryptography"
+    topic_slug: "5.4-asymmetric-cryptography"
+    slug: "5.4.d-pki-certificates"
+    bullet: "PKI and digital certificates"
+    lo: ["5.4.B", "5.4.C"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "MIT OCW", reference: "NIST", practice: "GeeksforGeeks", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  # --- Topic 5.5 Protecting Applications ---
+  - id: "5.5.a"
+    unit: 5
+    topic: "5.5 Protecting Applications"
+    topic_slug: "5.5-protecting-applications"
+    slug: "5.5.a-input-validation"
+    bullet: "Input validation and sanitization"
+    lo: ["5.5.A"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "OWASP", reference: "GeeksforGeeks", practice: "PortSwigger", repo: "OWASP/wstg" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "5.5.b"
+    unit: 5
+    topic: "5.5 Protecting Applications"
+    topic_slug: "5.5-protecting-applications"
+    slug: "5.5.b-secure-coding"
+    bullet: "Secure coding practices"
+    lo: ["5.5.A", "5.5.B"]
+    skills: ["Mitigate Risk"]
+    sources: { deep: "OWASP", reference: "GeeksforGeeks", practice: "PortSwigger", repo: "OWASP/wstg" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "5.5.c"
+    unit: 5
+    topic: "5.5 Protecting Applications"
+    topic_slug: "5.5-protecting-applications"
+    slug: "5.5.c-app-security-testing"
+    bullet: "Application security testing (SAST/DAST)"
+    lo: ["5.5.B", "5.5.C"]
+    skills: ["Detect Attacks", "Mitigate Risk"]
+    sources: { deep: "OWASP", reference: "GeeksforGeeks", practice: "PortSwigger", repo: "OWASP/wstg" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  # --- Topic 5.6 Detecting Attacks on Data and Applications ---
+  - id: "5.6.a"
+    unit: 5
+    topic: "5.6 Detecting Attacks on Data and Applications"
+    topic_slug: "5.6-detecting-app-data-attacks"
+    slug: "5.6.a-application-monitoring"
+    bullet: "Application monitoring and logging"
+    lo: ["5.6.A"]
+    skills: ["Detect Attacks"]
+    sources: { deep: "OWASP", reference: "NIST", practice: "PortSwigger", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "5.6.b"
+    unit: 5
+    topic: "5.6 Detecting Attacks on Data and Applications"
+    topic_slug: "5.6-detecting-app-data-attacks"
+    slug: "5.6.b-data-loss-detection"
+    bullet: "Data loss detection (DLP)"
+    lo: ["5.6.B"]
+    skills: ["Detect Attacks"]
+    sources: { deep: "OWASP", reference: "NIST", practice: "PortSwigger", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+  - id: "5.6.c"
+    unit: 5
+    topic: "5.6 Detecting Attacks on Data and Applications"
+    topic_slug: "5.6-detecting-app-data-attacks"
+    slug: "5.6.c-evidence-analysis"
+    bullet: "Digital evidence analysis and attack classification"
+    lo: ["5.6.B", "5.6.C"]
+    skills: ["Detect Attacks", "Collaborate"]
+    sources: { deep: "OWASP", reference: "NIST", practice: "PortSwigger", repo: "LetsDefend/Free-Cybersecurity-Resources" }
+    lab: false
+    status: { lesson: todo, sim: todo, problem: todo, quiz: todo, activity: todo, blackbox: todo }
+
+# ===================== UNITS 2-5 — topic stubs (next pass) =====================
+# Built later by repeating the Unit-1 pattern. Listed so the index/portal show the full map.
+topic_stubs:
+  - { unit: 2, id: "2.1", title: "Cyber Foundations (CIA triad, threat actors, risk)" }
+  - { unit: 2, id: "2.2", title: "Physical Vulnerabilities and Attacks" }
+  - { unit: 2, id: "2.3", title: "Protecting Physical Spaces" }
+  - { unit: 2, id: "2.4", title: "Detecting Physical Attacks" }
+  - { unit: 3, id: "3.1", title: "Network Vulnerabilities and Attacks" }
+  - { unit: 3, id: "3.2", title: "Protecting Networks: Managerial & Wireless Security" }
+  - { unit: 3, id: "3.3", title: "Protecting Networks: Segmentation" }
+  - { unit: 3, id: "3.4", title: "Protecting Networks: Firewalls" }
+  - { unit: 3, id: "3.5", title: "Detecting Network Attacks" }
+  - { unit: 4, id: "4.1", title: "Device Vulnerabilities and Attacks" }
+  - { unit: 4, id: "4.2", title: "Authentication" }
+  - { unit: 4, id: "4.3", title: "Protecting Devices" }
+  - { unit: 4, id: "4.4", title: "Detecting Attacks on Devices" }
+  - { unit: 5, id: "5.1", title: "Application and Data Vulnerabilities and Attacks" }
+  - { unit: 5, id: "5.2", title: "Protecting Applications and Data: Access Controls" }
+  - { unit: 5, id: "5.3", title: "Protecting Stored Data with Cryptography" }
+  - { unit: 5, id: "5.4", title: "Asymmetric Cryptography" }
+  - { unit: 5, id: "5.5", title: "Protecting Applications" }
+  - { unit: 5, id: "5.6", title: "Detecting Attacks on Data and Applications" }

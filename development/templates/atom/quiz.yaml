@@ -1,0 +1,32 @@
+# QUIZ TEMPLATE — canonical item bank for this atom (single source of truth).
+# Consumed by: local self-check (portal) AND gen/export.py -> Google Forms.
+# Types: mcq | multi | short | code. Keep 4-8 items. Answers must match the lesson.
+atom: "{{ATOM_ID}}"
+title: "{{ATOM_TITLE}}"
+lo: ["{{LO_CODES}}"]
+items:
+  - id: q1
+    type: mcq
+    prompt: "{{question}}"
+    options: ["{{a}}", "{{b}}", "{{c}}", "{{d}}"]
+    answer: 1            # 0-based index of correct option
+    points: 1
+    explain: "{{why}}"
+  - id: q2
+    type: multi          # multiple correct
+    prompt: "{{question}}"
+    options: ["{{a}}", "{{b}}", "{{c}}", "{{d}}"]
+    answer: [0, 2]
+    points: 2
+    explain: "{{why}}"
+  - id: q3
+    type: short
+    prompt: "{{question}}"
+    accept: ["{{accepted answer}}", "{{synonym}}"]   # case-insensitive contains-match
+    points: 1
+    explain: "{{model answer}}"
+  - id: q4
+    type: code
+    prompt: "{{links to problem/ — auto-graded by tests}}"
+    grader: "problem"     # graded by problem/tests
+    points: 3

@@ -1,0 +1,11 @@
+# OPTIONAL LAB (multi-service atoms only). Offline: images come from vendor/images via the
+# VM's local registry; no internet pull at runtime. Replace the angle-bracket placeholders.
+services:
+  app:
+    build: ./app
+    image: apcyber/{{ATOM_ID}}-app:local      # saved to vendor/images by gen/mirror.py
+    ports:
+      - "{{PORT}}:80"                          # 81<unit><nn> per atoms.yaml
+    environment:
+      - SEED=1337                              # deterministic scenario
+    # no external network needed; everything is local/synthetic

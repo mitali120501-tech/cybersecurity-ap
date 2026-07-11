@@ -1,0 +1,45 @@
+name: Deploy course to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "portal/**"
+      - "assets/theme/**"
+      - "pages/**"
+      - "README.md"
+      - "CONTENTS.md"
+      - "SCHEMA.md"
+      - "THEME.md"
+      - "gen/stage_site.py"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch: {}
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Stage Jekyll source
+        run: python3 gen/stage_site.py
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.2"
+          bundler-cache: false
+          working-directory: build/site_src
+
+      - name: Build with Jekyll
+        working-directory: build/site_src
+        run: |
+          gem install bundler jekyll
+          jekyll build --destination _site
+
+      - name: Deploy to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: build/site_src/_site
+          publish_branch: gh-pages

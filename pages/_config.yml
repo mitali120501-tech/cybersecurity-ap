@@ -1,0 +1,12 @@
+title: AP Cybersecurity
+description: Self-contained AP Career Kickstart Cybersecurity course
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+include: [".nojekyll"]
+defaults:
+  - scope: { path: "content" }
+    values: { layout: "atom" }
+  - scope: { path: "" }
+    values: { layout: "default" }
